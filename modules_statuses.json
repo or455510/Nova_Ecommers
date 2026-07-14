@@ -1,0 +1,15 @@
+{
+  "Core": true,
+  "Catalog": true,
+  "Storefront": true,
+  "Cart": true,
+  "Wishlist": true,
+  "Orders": true,
+  "Account": true,
+  "Auth": true,
+  "Admin": true,
+  "Coupons": true,
+  "Reviews": true,
+  "Marketers": true,
+  "Contact": true
+}

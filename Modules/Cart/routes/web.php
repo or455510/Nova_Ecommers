@@ -1,0 +1,2 @@
+<?php
+use Illuminate\Support\Facades\Route;use Modules\Cart\app\Http\Controllers\CartController;Route::get('/cart',[CartController::class,'index'])->name('cart.index');Route::post('/cart/add',[CartController::class,'add'])->name('cart.add');Route::post('/cart/{id}/update',[CartController::class,'update'])->name('cart.update');Route::post('/cart/{id}/remove',[CartController::class,'remove'])->name('cart.remove');Route::post('/cart/clear',[CartController::class,'clear'])->name('cart.clear');
